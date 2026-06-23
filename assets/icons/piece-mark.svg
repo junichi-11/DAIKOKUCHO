@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 86" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#2f2825" flood-opacity="0.16"/>
+    </filter>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D6A3A0"/>
+      <stop offset="1" stop-color="#B86F72"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4B9B5"/>
+      <stop offset="1" stop-color="#C78686"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 添付画像と同じS字型：上段2マス、下段2マスを右へ1マスずらした形 -->
+  <g filter="url(#shadow)" transform="translate(12 11) rotate(-6 48 32)">
+    <path d="M0 0H64V32H96V64H32V32H0V0Z" fill="url(#face)" stroke="#4A403A" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- cell divisions -->
+    <path d="M32 0V64M64 32V64M0 32H64" stroke="#4A403A" stroke-width="2.2" stroke-linecap="square" opacity="0.92"/>
+
+    <!-- subtle modern highlights -->
+    <rect x="7" y="7" width="20" height="18" fill="url(#soft)" opacity="0.55"/>
+    <rect x="39" y="7" width="18" height="18" fill="#E7C1BC" opacity="0.42"/>
+    <rect x="39" y="39" width="18" height="18" fill="#D9A2A0" opacity="0.38"/>
+    <rect x="71" y="39" width="18" height="18" fill="#E2B5B1" opacity="0.42"/>
+  </g>
+</svg>
